@@ -20,7 +20,7 @@ export default function HomePage() {
       <div className="intro-grid">
         <div className="intro-copy">
           <h1 id="intro-name">Abdallah Yehya</h1>
-          <p className="intro-role">AI engineer and full-stack developer in Giza, Egypt</p>
+          <p className="intro-role">AI engineer, full-stack developer and software engineer in Giza (Greater Cairo), Egypt</p>
           <p className="intro-statement">{statement}</p>
           <p className="intro-availability">{availability}</p>
           <p className="intro-actions">

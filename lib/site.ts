@@ -6,9 +6,9 @@ export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://abdallah-ye
 export const siteName = 'Abdallah Yehya'
 
 // Update this date whenever the portfolio content changes; the sitemap reports it to search engines.
-export const contentUpdatedAt = '2026-11-25'
+export const contentUpdatedAt = '2026-12-06'
 
-export const siteTitle = 'Abdallah Yehya Portfolio – AI Engineer & Full-Stack Developer'
+export const siteTitle = 'Abdallah Yehya – AI Engineer & Full-Stack Developer in Egypt'
 
 export const siteDescription =
   'Abdallah Yehya, AI engineer and full-stack developer in Giza, Egypt. Measured LLM systems: agentic NL2SQL, bilingual Arabic/English RAG and AI agents.'
@@ -20,7 +20,9 @@ export const projectsDescription =
 
 export const ogImage = { url: `${siteUrl}/og-image.jpg`, width: 1200, height: 630 }
 
-export const portraitUrl = `${siteUrl}/abdallah-yehya.jpg`
+// The portrait shown on the home page; structured data and the image sitemap point here.
+export const portraitUrl = `${siteUrl}/abdallah-yehya-portrait.webp`
+export const portraitSize = { width: 720, height: 960 }
 
 export const fullName = 'Abdallah Yehya Soliman'
 

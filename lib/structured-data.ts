@@ -1,10 +1,23 @@
 import type { CaseStudy } from './case-studies'
 import {
-  arabicNameVariants, contentUpdatedAt, email, nameVariants, personId, portraitUrl, profileLinks,
+  arabicNameVariants, contentUpdatedAt, email, nameVariants, personId, portraitSize, portraitUrl, profileLinks,
   siteDescription, siteName, siteUrl,
 } from './site'
 
 const websiteId = `${siteUrl}/#website`
+const portraitId = `${siteUrl}/#portrait`
+
+const portrait = {
+  '@type': 'ImageObject',
+  '@id': portraitId,
+  url: portraitUrl,
+  contentUrl: portraitUrl,
+  ...portraitSize,
+  caption: 'Abdallah Yehya Soliman, AI engineer in Giza, Egypt',
+  creditText: 'Abdallah Yehya',
+  creator: { '@id': personId },
+  copyrightNotice: '© Abdallah Yehya',
+}
 
 export const person = {
   '@type': 'Person',
@@ -13,10 +26,15 @@ export const person = {
   alternateName: [...nameVariants, ...arabicNameVariants],
   givenName: 'Abdallah',
   familyName: 'Yehya',
-  jobTitle: 'AI Engineer and Full-Stack Developer',
+  jobTitle: ['AI Engineer', 'Full-Stack Developer', 'Software Engineer'],
   description: siteDescription,
   url: siteUrl,
-  image: portraitUrl,
+  image: portrait,
+  hasOccupation: [
+    { name: 'AI Engineer', skills: 'LLM applications, AI agents, RAG, Text-to-SQL, machine learning, computer vision' },
+    { name: 'Full-Stack Developer', skills: 'Next.js, TypeScript, React, FastAPI, PostgreSQL, REST APIs' },
+    { name: 'Software Engineer', skills: 'Python, TypeScript, SQL, testing, CI/CD, relational database design' },
+  ].map(job => ({ '@type': 'Occupation', ...job, occupationLocation: { '@type': 'Country', name: 'Egypt' } })),
   email: `mailto:${email}`,
   sameAs: profileLinks,
   address: { '@type': 'PostalAddress', addressLocality: 'Giza', addressCountry: 'EG' },
@@ -65,6 +83,7 @@ export function profilePage(path: string, name: string) {
     dateModified: contentUpdatedAt,
     inLanguage: 'en',
     mainEntity: { '@id': personId },
+    primaryImageOfPage: { '@id': portraitId },
     isPartOf: { '@id': websiteId },
   }
 }
