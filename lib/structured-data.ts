@@ -13,7 +13,7 @@ const portrait = {
   url: portraitUrl,
   contentUrl: portraitUrl,
   ...portraitSize,
-  caption: 'Abdallah Yehya Soliman, AI engineer in Giza, Egypt',
+  caption: 'Abdallah Yehya Soliman, AI engineer in Cairo, Egypt',
   creditText: 'Abdallah Yehya',
   creator: { '@id': personId },
   copyrightNotice: '© Abdallah Yehya',
@@ -37,7 +37,7 @@ export const person = {
   ].map(job => ({ '@type': 'Occupation', ...job, occupationLocation: { '@type': 'Country', name: 'Egypt' } })),
   email: `mailto:${email}`,
   sameAs: profileLinks,
-  address: { '@type': 'PostalAddress', addressLocality: 'Giza', addressCountry: 'EG' },
+  address: { '@type': 'PostalAddress', addressLocality: 'Cairo', addressCountry: 'EG' },
   alumniOf: {
     '@type': 'CollegeOrUniversity',
     name: 'Ain Shams University',

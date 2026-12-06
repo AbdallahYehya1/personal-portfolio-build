@@ -11,7 +11,7 @@ export const contentUpdatedAt = '2026-12-06'
 export const siteTitle = 'Abdallah Yehya – AI Engineer & Full-Stack Developer in Egypt'
 
 export const siteDescription =
-  'Abdallah Yehya, AI engineer and full-stack developer in Giza, Egypt. Measured LLM systems: agentic NL2SQL, bilingual Arabic/English RAG and AI agents.'
+  'Abdallah Yehya, AI engineer and full-stack developer in Cairo, Egypt. Measured LLM systems: agentic NL2SQL, bilingual Arabic/English RAG and AI agents.'
 
 export const projectsTitle = 'Projects – Abdallah Yehya'
 

@@ -20,7 +20,7 @@ export default function HomePage() {
       <div className="intro-grid">
         <div className="intro-copy">
           <h1 id="intro-name">Abdallah Yehya</h1>
-          <p className="intro-role">AI engineer, full-stack developer and software engineer in Giza (Greater Cairo), Egypt</p>
+          <p className="intro-role">AI engineer, full-stack developer and software engineer in Cairo, Egypt</p>
           <p className="intro-statement">{statement}</p>
           <p className="intro-availability">{availability}</p>
           <p className="intro-actions">
@@ -94,7 +94,7 @@ export default function HomePage() {
     <section id="about" className="section container" aria-labelledby="about-heading">
       <div className="section-head"><h2 id="about-heading">About</h2></div>
       <div className="about-text">
-        <p>I&apos;m Abdallah Yehya Soliman, an AI engineer and full-stack developer based in Giza, Egypt. I earned my Bachelor&apos;s degree in Computer Science from Ain Shams University in 2024, and my team&apos;s graduation project, the Smart School System, received an A.</p>
+        <p>I&apos;m Abdallah Yehya Soliman, an AI engineer and full-stack developer based in Cairo, Egypt. I earned my Bachelor&apos;s degree in Computer Science from Ain Shams University in 2024, and my team&apos;s graduation project, the Smart School System, received an A.</p>
         <p>Since then I have built AI products end to end and measured them: an <Link href="/projects/nl2sql">agentic NL2SQL platform</Link>, <Link href="/projects/ai-wellness-egypt">AI Wellness Egypt</Link>, a bilingual Arabic/English RAG assistant, and <Link href="/projects/jobhunt">JobHunt</Link>, a job-matching agent. I build the applications around them too, with Next.js, TypeScript, FastAPI and PostgreSQL, including a freelance product-management and checkout app for Modern Broadcast Center.</p>
         <p>My earlier experience includes a backend internship at Trans-IT and a business-intelligence internship at Coca-Cola Egypt. I recently completed a 150-hour AI Advanced Diploma covering AI agents, large language models, RAG, vector databases and MLOps.</p>
         <p>Languages: {languages}</p>
